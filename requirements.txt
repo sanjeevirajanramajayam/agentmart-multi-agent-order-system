@@ -1,0 +1,10 @@
+google-adk
+fastapi
+uvicorn
+pymongo
+pydantic
+python-dotenv
+httpx
+google-genai
+streamlit
+requests
